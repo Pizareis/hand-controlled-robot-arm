@@ -1,0 +1,8 @@
+=======================================================
+ İleri kinematik doğrulaması (1000 rastgele konfigürasyon)
+=======================================================
+ Konum farkı   - ortalama: 3.13e-13 mm, en büyük: 1.06e-12 mm
+ Yönelim farkı - ortalama: 4.12e-09 °,  en büyük: 1.71e-06 °
+-------------------------------------------------------
+ SONUÇ: BAŞARILI - hesaplar MuJoCo ile birebir aynı ✔
+=======================================================
